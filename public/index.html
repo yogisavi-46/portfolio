@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yogeshvarman S – Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="#top" class="mark">YS</a>
+  <nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <p class="intro">Computer Science student, Rathinam Technical Campus</p>
+    <h1>Yogeshvarman S</h1>
+    <p class="lead">I build web applications from the database up. This site is one: the projects below are loaded live from a MongoDB database through an Express API.</p>
+    <a class="btn" href="#projects">See my projects</a>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="cols">
+      <p>Write two or three sentences here about what you study, what you enjoy building, and what you are looking for (internship, open-source, a first job).</p>
+      <ul class="skills">
+        <li>HTML, CSS, JavaScript</li><li>Node.js, Express</li><li>MongoDB</li>
+        <li>Python</li><li>Git and GitHub</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ol id="project-list" class="projects"><li class="status">Loading projects…</li></ol>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <form id="contact-form">
+      <label>Name <input name="name" required maxlength="100" autocomplete="name"></label>
+      <label>Email <input name="email" type="email" required autocomplete="email"></label>
+      <label>Message <textarea name="message" rows="5" required maxlength="2000"></textarea></label>
+      <button class="btn" type="submit">Send message</button>
+      <p id="form-status" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer>© <span id="year"></span> Yogeshvarman S</footer>
+<script src="app.js"></script>
+</body>
+</html>
